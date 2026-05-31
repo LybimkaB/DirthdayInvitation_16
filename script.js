@@ -54,7 +54,7 @@ function submitToGoogleForm(data) {
 
 // ---------- ТАЙМЕР ----------
 function updateCountdown() {
-    const target = new Date(2026, 5, 20, 14, 0, 0).getTime();
+    const target = new Date(2026, 5, 20, 16, 0, 0).getTime();
     const now = new Date().getTime();
     const diff = target - now;
     if (diff <= 0) {
